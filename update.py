@@ -335,7 +335,17 @@ class LocaleUpdater:
         lines = content.split("\n")
         modified = False
 
+        preserve_badge = False
         for i, line in enumerate(lines):
+            if file_path.name == "aboutAddons.ftl" and line and not line[0].isspace():
+                # These badges describe Firefox recommendations and Mozilla authorship.
+                preserve_badge = line.partition("=")[0].rstrip() in {
+                    "addon-badge-recommended4",
+                    "addon-badge-line4",
+                }
+            if preserve_badge:
+                continue
+
             # Skip comment lines and empty lines
             if line.strip().startswith("#") or not line.strip():
                 continue

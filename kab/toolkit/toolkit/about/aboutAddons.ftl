@@ -439,7 +439,7 @@ addon-badge-verified4 =
 # recommendation. As such, we hard code "Firefox" and avoid personalising
 # language like the words "our" or "we".
 addon-badge-recommended4 =
-    .title = Waterfox ur ittwelleh ala isiɣzaf yemṣadan d yilugan icudden ɣer tɣellist akked timellit.
+    .title = Firefox ur ittwelleh ala isiɣzaf yemṣadan d yilugan icudden ɣer tɣellist akked timellit.
 
 ##
 

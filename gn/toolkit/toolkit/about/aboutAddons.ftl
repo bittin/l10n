@@ -440,7 +440,7 @@ addon-badge-verified2 =
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
-    .title = Jepysokue BrowserWorks ojapopyréva. Orekopaite tekorosã ha ha’eve
+    .title = Jepysokue Mozilla ojapopyréva. Orekopaite tekorosã ha ha’eve
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are performing the
@@ -454,7 +454,7 @@ addon-badge-verified4 =
 # recommendation. As such, we hard code "Firefox" and avoid personalising
 # language like the words "our" or "we".
 addon-badge-recommended4 =
-    .title = Waterfox omomba’e jepysokue oguerekóva tekorosã ha ñemboguataporã añónte
+    .title = Firefox omomba’e jepysokue oguerekóva tekorosã ha ñemboguataporã añónte
 
 ##
 

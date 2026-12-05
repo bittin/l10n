@@ -465,7 +465,7 @@ addon-badge-verified2 =
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
-    .title = Estyniad swyddogol wedi'i adeiladu gan BrowserWorks. Mae'n cydfynd â safonau diogelwch a pherfformiad
+    .title = Estyniad swyddogol wedi'i adeiladu gan Mozilla. Mae'n cydfynd â safonau diogelwch a pherfformiad
 # This string needs to work in the context of other forks that are not Firefox
 # or built by Mozilla. In particular, we do not want to imply that an
 # organisation other than Mozilla or the Firefox team are performing the
@@ -479,7 +479,7 @@ addon-badge-verified4 =
 # recommendation. As such, we hard code "Firefox" and avoid personalising
 # language like the words "our" or "we".
 addon-badge-recommended4 =
-    .title = Dim ond estyniadau sy'n cwrdd â'n safonau diogelwch a pherfformiad y mae Waterfox yn eu hargymell
+    .title = Dim ond estyniadau sy'n cwrdd â'n safonau diogelwch a pherfformiad y mae Firefox yn eu hargymell
 
 ##
 

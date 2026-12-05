@@ -424,7 +424,7 @@ addon-badge-verified2 =
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
-    .title = Extension oficiala creada per BrowserWorks. Seguís los estandards de seguretat e de performança.
+    .title = Extension oficiala creada per Mozilla. Seguís los estandards de seguretat e de performança.
 
 ##
 

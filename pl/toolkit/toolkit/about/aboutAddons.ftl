@@ -465,7 +465,7 @@ addon-badge-verified4 =
 # recommendation. As such, we hard code "Firefox" and avoid personalising
 # language like the words "our" or "we".
 addon-badge-recommended4 =
-    .title = Waterfox poleca wyłącznie rozszerzenia spełniające standardy bezpieczeństwa i wydajności
+    .title = Firefox poleca wyłącznie rozszerzenia spełniające standardy bezpieczeństwa i wydajności
 
 ##
 

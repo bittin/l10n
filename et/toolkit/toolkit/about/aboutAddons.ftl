@@ -387,7 +387,7 @@ addon-badge-verified2 =
 # We hard code "Mozilla" in the string below because the extensions are built
 # by Mozilla and we don't want forks to display "by Fork".
 addon-badge-line4 =
-    .title = BrowserWorks loodud ametlik laiendus. Vastab turva- ja jõudlusstandarditele
+    .title = Mozilla loodud ametlik laiendus. Vastab turva- ja jõudlusstandarditele
 
 ##
 
