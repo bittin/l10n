@@ -252,3 +252,48 @@ feeds-unread-count =
         [one] fuente
        *[other] fuentes
     }
+feeds-status-reloaded-all = Canales actualizados.
+feeds-error-subscription-limit = Puedes suscribirte a un máximo de { $limit } canales. Elimina una suscripción antes de añadir otra.
+feeds-error-refresh-all =
+    { $count ->
+        [one] No se pudo actualizar un canal. Los artículos en caché siguen disponibles. Inténtalo de nuevo más tarde.
+       *[other] No se pudieron actualizar { $count } canales. Los artículos en caché siguen disponibles. Inténtalo de nuevo más tarde.
+    }
+feeds-refresh-all = Actualizar todos los canales
+feeds-refreshing-all = Actualizando canales…
+sidebar-menu-feeds-label =
+    .label = Canales
+feeds-sidebar-header =
+    .heading = Canales
+feeds-sidebar-search =
+    .aria-label = Buscar canales y titulares
+    .placeholder = Buscar canales
+feeds-sidebar-unread = Todos los no leídos
+feeds-sidebar-refresh =
+    .title = Actualizar canales
+    .aria-label = Actualizar canales
+feeds-sidebar-open-reader = Abrir lector completo
+feeds-sidebar-open-reader-button =
+    .aria-label = Abrir lector completo
+    .title = Abrir lector completo
+feeds-sidebar-article-read =
+    .aria-description = Leído
+feeds-sidebar-article-unread =
+    .aria-description = No leído
+feeds-sidebar-mark-read =
+    .aria-label = Marcar «{ $title }» como leído
+    .title = Marcar como leído
+feeds-sidebar-mark-unread =
+    .aria-label = Marcar «{ $title }» como no leído
+    .title = Marcar como no leído
+feeds-sidebar-open-source =
+    .aria-label = Abrir lector completo para { $title }
+feeds-sidebar-error = No se pudieron actualizar los canales. Inténtalo de nuevo más tarde.
+feeds-sidebar-storage-error = No se pudieron cargar tus suscripciones a canales. Abre el lector completo para intentarlo de nuevo.
+feeds-sidebar-recovery-notice = Tus suscripciones a canales se recuperaron desde una copia de seguridad o desde canales en caché.
+feeds-sidebar-source =
+    .aria-label =
+        { $title }, { $count } { $count ->
+            [one] artículo no leído
+           *[other] artículos no leídos
+        }
