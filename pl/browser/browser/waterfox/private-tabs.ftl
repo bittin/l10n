@@ -4,23 +4,20 @@
 
 open-all-private =
     .label = Otwórz wszystkie w prywatnych kartach
-
 open-all-links-private =
-    .label = Otwórz wszystkie odnośniki w prywatnych kartach
-
+    .label = Otwórz wszystkie linki w prywatnych kartach
 open-private-tab =
-    .label = Otwórz w nowej prywatnej karcie
-
+    .label = Otwórz w nowej prywatnej karcie
 new-private-tab =
     .label = Nowa prywatna karta
     .tooltiptext = Otwórz nową prywatną kartę
-
 open-link-private =
-    .label = Otwórz odnośnik w nowej prywatnej karcie
-
+    .label = Otwórz link w nowej prywatnej karcie
 private-tab =
     .label =
         { $isPrivate ->
             [true] Ustaw jako zwykłą kartę
            *[false] Ustaw jako prywatną kartę
         }
+waterfox-tabs-private-new-tab-button-toggle =
+    .label = Pokazuj przycisk prywatnej karty obok przycisku nowej karty
