@@ -4,14 +4,14 @@
 
 status-bar =
     .label = Pasek stanu
-
 statusbar-enabled =
     .label = Wyświetlaj pasek stanu
-
 statusbar-show-links =
-    .label = Wyświetlaj linki na pasku stanu
-
+    .label = Wyświetlaj linki
 statusbar-contrast-text =
-    .label = Kontrastowy kolor adresu URL na pasku stanu
-
+    .label = Kontrastowy kolor tekstu na pasku stanu
 statusbar-header = Pasek stanu
+waterfox-status-bar-toolbar =
+    .toolbarname = Pasek stanu
+waterfox-status-bar-text =
+    .label = Tekst stanu
