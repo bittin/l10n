@@ -5,9 +5,9 @@
 status-bar =
     .label = Pasek stanu
 statusbar-enabled =
-    .label = Wyświetlaj pasek stanu
+    .label = Pokaż pasek stanu
 statusbar-show-links =
-    .label = Wyświetlaj linki
+    .label = Pokazuj linki
 statusbar-contrast-text =
     .label = Kontrastowy kolor tekstu na pasku stanu
 statusbar-header = Pasek stanu
