@@ -185,3 +185,30 @@ waterfox-appearance-chrome-sheet-all-themes =
     .label = سارے تھیم
 waterfox-appearance-chrome-sheet-off =
     .label = بند
+square-button-edges =
+    .label = چورس بٹݨ دے کونے
+square-checkbox =
+    .label = چورس چیک باکس
+square-field =
+    .label = چورس اندراج فیلڈ دے کونے
+square-menu-item =
+    .label = چورس سیاق مینو آئٹم دے کونے
+square-menu-panel =
+    .label = چورس ایپ مینو پینل دے کونے
+square-menu-popup =
+    .label = چورس سیاق مینو پینل دے کونے
+square-panel-item =
+    .label = چورس ایپ مینو آئٹم دے کونے
+square-tab-edges =
+    .label = چورس ٹیب دے کونے
+waterfox-appearance-browser-style-group =
+    .label = براؤزر انداز.description = Waterfox دا مجموعی انداز چُݨو۔
+waterfox-appearance-interface-customizations-group =
+    .label = انٹرفیس دیاں تبدیلیاں.description = ٹیبز، ٹول بارز، آئیکنز تے مواد کیتے اضافی کنٹرول۔
+waterfox-appearance-chrome-sheet =
+    .label = انٹرفیس دیاں تبدیلیاں لوڈ کرو
+    .description = Waterfox دی انٹرفیس اسٹائل شیٹ ان لوڈ کرݨ تے اوندے کنٹرول کیتے ڳئے اختیارات لُکاوݨ کیتے بند کرو۔
+waterfox-appearance-browser-style-option-nova =
+    .label = Nova.title = معیاری براؤزر کروم اُتے Waterfox دا خاص انداز۔
+waterfox-appearance-browser-style-option-proton =
+    .label = Proton.title = جدید معیاری براؤزر انداز۔
