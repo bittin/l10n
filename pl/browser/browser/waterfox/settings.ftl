@@ -13,5 +13,5 @@ waterfox-update-application-disabled =
     .description = Ręczne sprawdzanie pozostaje dostępne.
     .accesskey = N
 waterfox-update-application-warning-cross-user-setting =
-    .message = Wybór automatycznego pobierania dotyczy całej instalacji w Windowsie, natomiast wyłączenie automatycznego sprawdzania dotyczy tylko tego profilu.
+    .message = Wybór automatycznego pobierania dotyczy całej instalacji na Windowsie, natomiast wyłączenie automatycznego sprawdzania dotyczy tylko tego profilu.
 waterfox-settings-exclusive-badge = Tylko w Waterfoksie
