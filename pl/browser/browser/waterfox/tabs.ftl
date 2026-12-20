@@ -2,79 +2,119 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
-restart-prompt-title = Restart przeglądarki { -brand-short-name }
-
-restart-prompt-question = Czy na pewno chcesz ponownie uruchomić przeglądarkę { -brand-short-name } ?
-
+restart-prompt-title = Uruchom ponownie przeglądarkę { -brand-short-name }
+restart-prompt-question = Czy na pewno chcesz ponownie uruchomić przeglądarkę { -brand-short-name }?
 appmenuitem-restart-browser =
-    .label = Zrestartuj
-
+    .label = Uruchom ponownie
 copy-tab-link =
-    .label = Kopiuj URL karty
-
+    .label = Skopiuj link karty
 copy-all-urls =
-    .label = Kopiuj URL wszystkich kart
-
+    .label = Skopiuj linki wszystkich kart
 unload-tab =
-    .label = Usuń z pamięci
-
-tab-position-header = Pozycja paska kart
-
+    .label = Usuń kartę z pamięci
+tab-position-header = Położenie paska kart
 tab-bar-top-above =
     .label = Na górze nad paskiem adresu
-
 tab-bar-top-below =
     .label = Na górze pod paskiem adresu
-
 tab-bar-bottom-above =
     .label = Na dole nad paskiem stanu
-
 tab-bar-bottom-below =
     .label = Na dole pod paskiem stanu
-
-tab-additional-header = Dodatkowe preferencje kart
-
+tab-additional-header = Dodatkowe ustawienia kart
 pinned-icon-only =
-    .label = Wyświetlaj tylko ikonę przypiętych kart
-
+    .label = Zmniejszaj przypięte karty do samej ikony witryny
 insert-after-current =
-    .label = Nowa karta za aktualną kartą
-
+    .label = Wstawiaj nową kartę za bieżącą kartą
 insert-related-after-current =
-    .label = Nowa powiązana karta za aktualną kartą
-
-restart-header = Opcja restart w menu
-
+    .label = Wstawiaj nową powiązaną kartę za bieżącą kartą
+restart-header = Pozycja ponownego uruchamiania w menu
 restart-show-button =
-    .label = Wyświetlaj przycisk restartu na panelu
-
+    .label = Pokazuj przycisk ponownego uruchomienia w panelu menu
 restart-purge-cache =
-    .label = Czyść pamięć podręczną szybkiego restartu podczas restartu przeglądarki
-
+    .label = Czyść pamięć podręczną uruchamiania przy ponownym uruchomieniu przeglądarki
 restart-require-confirmation =
-    .label = Wymagaj potwierdzenia restartu
-
-tab-feature-header = Menu kontekstowe kart
-
+    .label = Wymagaj potwierdzenia ponownego uruchomienia
+tab-feature-header = Menu kontekstowe karty
 show-duplicate-tab =
-    .label = Wyświetlaj opcję 'duplikuj kartę'
-
+    .label = Pokazuj pozycję duplikowania karty
 show-copy-url =
-    .label = Wyświetlaj opcję 'kopiuj adres URL karty'
-
+    .label = Pokazuj pozycję kopiowania adresu URL karty
 enable-copy-active-tab =
-    .label = Kopiuj adres URL jedynie z aktywnej karty
-
+    .label = Skopiuj adres URL tylko z aktywnej karty
 show-copy-all-urls =
-    .label = Wyświetlaj opcję 'kopiuj adresy URL wszystkich kart'
-
+    .label = Pokazuj pozycję kopiowania adresów URL wszystkich kart
 show-unload-tab =
-    .label = Wyświetlaj opcję 'usuń z pamięci'
-
+    .label = Pokazuj pozycję usuwania karty z pamięci
 bookmarks-bar-position-header = Położenie paska zakładek
-
 bookmarks-position-top =
     .label = Na górze
-
 bookmarks-position-bottom =
     .label = Na dole
+tabbrowser-confirm-session-restore-checkbox = Otwieraj poprzednie okna i karty
+waterfox-tabs-group =
+    .label = Karty Waterfoksa
+    .description = Położenie pasków kart i zakładek, dodatkowe pozycje w menu oraz automatyczne grupowanie kart.
+waterfox-tabs-keep-window-open-with-last-tab =
+    .label = Pozostaw okno otwarte po zamknięciu ostatniej karty
+    .accesskey = o
+waterfox-tabs-position-heading =
+    .label = Położenie pasków narzędzi
+waterfox-tabs-tab-bar-position-select =
+    .label = Położenie paska kart
+waterfox-tabs-tab-bar-option-top-above =
+    .label = Nad paskiem nawigacji
+waterfox-tabs-tab-bar-option-top-below =
+    .label = Pod paskiem nawigacji
+waterfox-tabs-tab-bar-option-bottom-above =
+    .label = Na dole, nad paskiem stanu
+waterfox-tabs-tab-bar-option-bottom-below =
+    .label = Na dole, pod paskiem stanu
+waterfox-tabs-bookmarks-bar-position-select =
+    .label = Położenie paska zakładek
+waterfox-tabs-bookmarks-bar-option-top =
+    .label = Na górze
+waterfox-tabs-bookmarks-bar-option-bottom =
+    .label = Na dole
+waterfox-tabs-menu-heading =
+    .label = Menu kontekstowe karty
+waterfox-tabs-duplicate-menu-toggle =
+    .label = Pokazuj pozycję „Duplikuj kartę”
+waterfox-tabs-copy-url-menu-toggle =
+    .label = Pokazuj pozycję „Skopiuj adres URL karty”
+waterfox-tabs-copy-active-url-toggle =
+    .label = Skopiuj adres URL aktywnej karty zamiast klikniętej
+waterfox-tabs-copy-all-urls-menu-toggle =
+    .label = Pokazuj pozycję „Skopiuj adresy URL wszystkich kart”
+waterfox-tabs-restart-heading =
+    .label = Ponowne uruchamianie
+waterfox-tabs-restart-menu-toggle =
+    .label = Pokazuj pozycję ponownego uruchamiania w menu
+waterfox-tabs-restart-confirm-toggle =
+    .label = Pytaj o potwierdzenie przed ponownym uruchomieniem
+waterfox-tabs-restart-clear-cache-toggle =
+    .label = Czyść pamięć podręczną uruchamiania przy ponownym uruchomieniu
+waterfox-tabs-display-heading =
+    .label = Wyświetlanie kart
+waterfox-tabs-pinned-icon-only-toggle =
+    .label = Zmniejszaj przypięte karty do samej ikony witryny
+waterfox-tabs-italicize-unread-toggle =
+    .label = Wyświetlaj nieprzeczytane karty kursywą
+waterfox-tabs-close-by-double-click-toggle =
+    .label = Zamykaj karty podwójnym kliknięciem
+    .description = Drzewo kart używa własnego zachowania podwójnego kliknięcia.
+waterfox-tabs-hide-close-buttons-toggle =
+    .label = Ukryj przycisk zamykania na kartach
+waterfox-tabs-grouping-heading =
+    .label = Automatyczne grupowanie kart
+waterfox-tabs-auto-group-toggle =
+    .label = Grupuj nowe karty z kartą, z której zostały otwarte
+waterfox-tabs-auto-group-placement-select =
+    .label = Miejsce dołączania nowych kart do grupy
+waterfox-tabs-auto-group-placement-option-after =
+    .label = Za kartą, z której zostały otwarte
+waterfox-tabs-auto-group-placement-option-first =
+    .label = Na początku grupy
+waterfox-tabs-auto-group-placement-option-last =
+    .label = Na końcu grupy
+waterfox-copy-url-notification = Skopiowano adres URL
