@@ -45,4 +45,4 @@ waterfox-doh-ultra-endpoint =
 waterfox-doh-status-ultra-active =
     .message = DNS poprzez OHTTP korzysta z przekaźnika { $relay } i dostawcy { $provider }
 waterfox-doh-status-ultra-error =
-    .message = DNS poprzez OHTTP nie działa. Zapytania przez przekaźnik { $relay } i dostawcę { $provider } kończą się błędem z powodu: ({ $reason }).
+    .message = DNS poprzez OHTTP nie działa. Zapytania przez przekaźnik { $relay } i dostawcę { $provider } kończą się błędem z powodu: { $reason }.
